@@ -137,11 +137,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       onClick: () => onNavigate('practice'),
     },
     {
-      title: 'План и шпаргалка',
-      subtitle: 'Ночной маршрут подготовки и все формулы на одной странице',
-      badge: '8 разделов',
+      title: 'Шпоры (Оригами A4)',
+      subtitle: '2 готовые карманные книжки-оригами на печать со всеми 25 билетами',
+      badge: '2 листа A4',
       icon: CalendarDays,
-      onClick: () => onNavigate('cheatsheet'),
+      onClick: () => onNavigate('origami'),
     },
     {
       title: 'Реальные билеты',

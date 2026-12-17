@@ -5,6 +5,7 @@ import {
   CheckSquare,
   CalendarDays,
   Ticket,
+  Scissors,
   Sun,
   Moon,
   RotateCcw,
@@ -27,8 +28,9 @@ import { TheoryModuleView } from './views/TheoryModuleView';
 import { PracticeArenaView } from './views/PracticeArenaView';
 import { TicketsSimulatorView } from './views/TicketsSimulatorView';
 import { CheatSheetView } from './views/CheatSheetView';
+import { OrigamiCheatsView } from './views/OrigamiCheatsView';
 
-export type AppView = 'dashboard' | 'theory' | 'practice' | 'cheatsheet' | 'tickets';
+export type AppView = 'dashboard' | 'theory' | 'practice' | 'cheatsheet' | 'tickets' | 'origami';
 
 const NAV_ITEMS: Array<{
   id: AppView;
@@ -38,8 +40,9 @@ const NAV_ITEMS: Array<{
   { id: 'dashboard', label: 'Главная', icon: Home },
   { id: 'theory', label: 'Теория', icon: BookOpen },
   { id: 'practice', label: 'Практика', icon: CheckSquare },
-  { id: 'cheatsheet', label: 'План и шпаргалка', icon: CalendarDays },
+  { id: 'cheatsheet', label: 'План и формулы', icon: CalendarDays },
   { id: 'tickets', label: 'Билеты', icon: Ticket },
+  { id: 'origami', label: 'Шпоры (Оригами A4)', icon: Scissors },
 ];
 
 export default function App() {
@@ -353,6 +356,8 @@ export default function App() {
                 onOpenTicket={handleOpenTicket}
               />
             )}
+
+            {activeView === 'origami' && <OrigamiCheatsView />}
           </main>
         </div>
       </div>
